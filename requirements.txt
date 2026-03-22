@@ -1,0 +1,8 @@
+# Remote Tutor Requirements
+langchain==0.1.16
+langchain-community==0.0.33
+faiss-cpu==1.8.0
+sentence-transformers==2.7.0
+tiktoken==0.6.0
+pydantic==2.7.0
+langchain-huggingface==0.0.1

@@ -1,0 +1,23 @@
+CHAPTER 1: Physics and Motion
+Newton's First Law states that an object will remain at rest or in uniform motion in a straight line unless acted upon by an external force. This is also known as the law of inertia.
+Newton's Second Law defines the relationship between an object's mass, its acceleration, and the applied force: F = ma. Force equals mass times acceleration.
+Newton's Third Law states that for every action, there is an equal and opposite reaction.
+Gravity is a natural phenomenon by which all things with mass or energy are brought toward one another. On Earth, gravity gives weight to physical objects.
+Kinematics is the branch of classical mechanics that describes the motion of points, bodies, and systems of bodies without considering the forces that cause them to move.
+Work is the energy transferred to or from an object via the application of force along a displacement.
+
+CHAPTER 2: History of Ancient Rome
+The Roman Empire was founded in 27 BC. It was a period of great territorial expansion and cultural achievements.
+Julius Caesar was a Roman general and statesman who played a critical role in the events that led to the demise of the Roman Republic and the rise of the Roman Empire.
+The Colosseum is an oval amphitheatre in the centre of the city of Rome, Italy.
+Pax Romana was a practically 200-year-long period of hegemonial peace and stability within the Roman Empire.
+The fall of the Western Roman Empire occurred in 476 AD when Odoacer deposed the Emperor Romulus Augustulus.
+Roman law forms the basic framework for civil law, the most widely used legal system today.
+
+CHAPTER 3: Biology and Cells
+Cells are the basic building blocks of all living things. The human body is composed of trillions of cells.
+Mitochondria are the powerhouses of the cell, generating most of the cell's supply of adenosine triphosphate (ATP), used as a source of chemical energy.
+The nucleus is a membrane-bound organelle found in eukaryotic cells. It contains the majority of the cell's genetic material.
+DNA (Deoxyribonucleic acid) is a polymer composed of two polynucleotide chains that coil around each other to form a double helix carrying genetic instructions.
+Photosynthesis is a process used by plants and other organisms to convert light energy into chemical energy that, through cellular respiration, can later be released to fuel the organism's activities.
+Osmosis is the spontaneous net movement or diffusion of solvent molecules through a selectively permeable membrane from a region of high water potential to a region of low water potential.
